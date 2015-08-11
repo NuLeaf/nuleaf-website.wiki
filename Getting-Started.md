@@ -20,7 +20,7 @@ Why we use Heroku will be elaborated upon in greater detail deeper in the wiki, 
   - [FileZilla](https://filezilla-project.org/) for all platforms
   - [`sftp` on the command line](https://docs.joyent.com/guides/ssh-guide/using-sftp-to-transfer-files/sftp-from-the-command-line) for Mac/Linux
 
-If you do not know whether to install Git from the first link or GitHub, just install it from GitHub. This wiki will go into further detail on the why and how of installing all of these tools later.
+If you do not know whether to install Git from the first link or GitHub, just install it from GitHub. This wiki will go into further detail on the why and how of using all of these tools later.
 
 ## Things you need to know
 The links/resources provided below are optional to learn from. Feel free to suggest/add your own links and resources. With that said, learning the topics is obviously **not** optional unless specified. The priority in which you learn them, however, may vary. Talk to your team leader about what order to learn these topics if you want to work on specific tasks (front-end or back-end). Otherwise, just follow the order in which the topics are listed here.

@@ -34,6 +34,8 @@ The links/resources provided below are optional to learn from. Feel free to sugg
   - If you want more, [Udacity](https://www.udacity.com/course/how-to-use-git-and-github--ud775) also has a course on using Git/GitHub.
 - PHP (back-end)
   - [Codecademy](https://www.codecademy.com/)
+- MySQL (back-end)
+  - [SQL Zoo](http://sqlzoo.net/wiki/SQL_Tutorial)
 - HTML/CSS and Javascript (front-end)
   - [Free Code Camp](http://www.freecodecamp.com/) covers all three + more and has a detailed learning track which links to other useful resources.
 

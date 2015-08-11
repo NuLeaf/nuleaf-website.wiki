@@ -13,4 +13,4 @@ With that aside, this wiki serves to get you NuLEAF interns up to speed and fami
 - Our established workflow
 - How to install/use all of the above
 
-Let's [get started](#).
+Let's [get started](https://github.com/NuLeaf/nuleaf-website/wiki/Getting-Started).

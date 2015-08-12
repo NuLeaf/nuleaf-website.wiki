@@ -13,4 +13,4 @@ With that aside, this wiki serves to get you NuLEAF interns up to speed and fami
 - Our established workflow
 - How to use all of the above
 
-Let's [get started](https://github.com/NuLeaf/nuleaf-website/wiki/Getting-Started).
+You can follow along with reading the wiki in order or skip to a certain section by using the sidebar on the right. Let's [get started](https://github.com/NuLeaf/nuleaf-website/wiki/Getting-Started).

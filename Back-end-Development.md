@@ -16,7 +16,7 @@ The main language you'll be working with in the back end is PHP. While there are
 MySQL stands for "My Structured Query Language". MySQL is a database, but it also provides a language that you need to learn. You won't be working with it directly for the most part, but you still need to understand how the language works, especially for fetching data from the database. There are other databases out there like Oracle SQL, PostgreSQL, and MongoDB. We chose MySQL because it's arguably the simplest to work with.
 
 ## Composer and Laravel
-For the most part, you will not have to worry about using Composer. Composer is simply a tool that PHP developers use to manage other PHP tools.
+For the most part, you will not have to worry about using Composer. Composer is simply a tool that PHP developers use to manage other PHP tools. Your team leader will usually take care of working with it and isn't something that needs to be checked frequently by multiple people.
 
 Laravel, on the other hand, you will get to know fondly. Laravel is a PHP web development "framework". Frameworks help to organize your code by giving it a very specific structure and frameworks can also help make web development easier for you by doing a lot of the tedious tasks for you. Once you get used to Laravel, you will (hopefully) start to see the difference in the amount of work that goes in when using a framework and when not using a framework.
 

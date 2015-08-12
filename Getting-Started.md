@@ -19,6 +19,9 @@ Why we use Heroku will be elaborated upon in greater detail deeper in the wiki, 
   - [WinSCP](https://winscp.net/eng/download.php) for Windows
   - [FileZilla](https://filezilla-project.org/) for all platforms
   - [`sftp` on the command line](https://docs.joyent.com/guides/ssh-guide/using-sftp-to-transfer-files/sftp-from-the-command-line) for Mac/Linux
+- A respectable text/code editor
+  - [Sublime Text 3](http://www.sublimetext.com/3)
+  - [Atom](https://atom.io/)
 
 If you do not know whether to install Git from the first link or GitHub, just install it from GitHub. This wiki will go into further detail on the why and how of using all of these tools later.
 
@@ -32,11 +35,11 @@ The links/resources provided below are optional to learn from. Feel free to sugg
   - Start with [Try Git](https://try.github.io/levels/1/challenges/1)
   - Move on to [Git Calisthenics](http://www.vikingcodeschool.com/web-development-basics/git-calisthenics)
   - If you want more, [Udacity](https://www.udacity.com/course/how-to-use-git-and-github--ud775) also has a course on using Git/GitHub.
+- HTML/CSS and Javascript (front-end)
+  - [Free Code Camp](http://www.freecodecamp.com/) covers all three + more and has a detailed learning track which links to other useful resources.
 - PHP (back-end)
   - [Codecademy](https://www.codecademy.com/)
 - MySQL (back-end)
   - [SQL Zoo](http://sqlzoo.net/wiki/SQL_Tutorial)
-- HTML/CSS and Javascript (front-end)
-  - [Free Code Camp](http://www.freecodecamp.com/) covers all three + more and has a detailed learning track which links to other useful resources.
 
 We recommend you learn the basics of the command line because you will most likely be working heavily with it in the future (*and it makes you look like a boss*). If you are wondering what front-end and back-end mean, a good way to remember is to look at what the words actually say. *Front*-end development involves how the website will actually look; in other words, you're working on the website's "face" and a face is usually on the *front* of something. *Back*-end development is even easier to remember, although no less easier to do. It is when you're working on the things that go on *behind* the scenes for the website. Full-stack is another term you might here along with these two. It simply means to develop both front and back-end, hence *full* aka *all*.

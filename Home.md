@@ -11,6 +11,6 @@ With that aside, this wiki serves to get you NuLEAF interns up to speed and fami
   - 3rd-party services
   - Developer tools
 - Our established workflow
-- How to install/use all of the above
+- How to use all of the above
 
 Let's [get started](https://github.com/NuLeaf/nuleaf-website/wiki/Getting-Started).

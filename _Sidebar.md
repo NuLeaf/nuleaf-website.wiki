@@ -1,3 +1,5 @@
+[This Wiki's Intention](https://github.com/NuLeaf/nuleaf-website/wiki)
+
 [Getting Started](https://github.com/NuLeaf/nuleaf-website/wiki/Getting-Started)
 
 [Git and GitHub](https://github.com/NuLeaf/nuleaf-website/wiki/Git-and-GitHub)

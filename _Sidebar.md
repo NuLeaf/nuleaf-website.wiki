@@ -5,4 +5,5 @@
 - [Back-End Development](https://github.com/NuLeaf/nuleaf-website/wiki/Back-end-Development)
 - [Contributing With Git/GitHub](https://github.com/NuLeaf/nuleaf-website/wiki/Contributing-With-Git-and-GitHub)
   - [Clone the repository](https://github.com/NuLeaf/nuleaf-website/wiki/Cloning-the-Repository-onto-your-Computer-Locally)
-  - [Push Your Changes](#)
+  - [Push Your Changes](https://github.com/NuLeaf/nuleaf-website/wiki/Pushing-your-Changes-to-GitHub-and-Heroku)
+  - [Pull Your Team's Changes](https://github.com/NuLeaf/nuleaf-website/wiki/Pull-Your-Team-Changes)

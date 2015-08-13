@@ -3,3 +3,4 @@ The following steps intend to walk you through contributing to the GitHub reposi
 ### Sections
 - Clone the repository to your computer to make changes
 - Push your changes to GitHub and Heroku
+- Pull your teammates' changes and stay up to date

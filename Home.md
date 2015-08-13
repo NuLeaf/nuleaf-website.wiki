@@ -1,4 +1,4 @@
-# This Wiki's Intention
+# NuLEAF || This Wiki's Intention
 For starters, have a look at [our site](http://nuleaftech.com/) where you can learn about NuLEAF Technologies' mission, pillars, and updates on events we publicly host.
 
 With that out of the way, if you are a NuLEAF Technologies CS intern, you have come to the right place. This wiki intends to help set you up to actually start contributing and will (hopefully) guide you smoothly through many of the steps to get to that level.

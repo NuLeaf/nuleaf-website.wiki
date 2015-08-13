@@ -7,3 +7,4 @@
   - [Clone the repository](https://github.com/NuLeaf/nuleaf-website/wiki/Cloning-the-Repository-onto-your-Computer-Locally)
   - [Push Your Changes](https://github.com/NuLeaf/nuleaf-website/wiki/Pushing-your-Changes-to-GitHub-and-Heroku)
   - [Pull Your Team's Changes](https://github.com/NuLeaf/nuleaf-website/wiki/Pull-Your-Team-Changes)
+- [Resources](https://github.com/NuLeaf/nuleaf-website/wiki/Resources)

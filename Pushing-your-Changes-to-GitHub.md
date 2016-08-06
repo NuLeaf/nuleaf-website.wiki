@@ -46,13 +46,3 @@ Now you're ready to push to GitHub. Before you go on, you need to ask your team 
 $ git push
 ```
 You may be asked for your GitHub username and password so be sure to enter those in. Once you get your prompt back, check the repository you just pushed to (in this case, the [nuleaf-website repository](https://github.com/NuLeaf/nuleaf-website)) and click the "Commits" section on the top left. You should see a log with all the commits everyone has made, including yours if you were successful.
-
-## Quick Summary
-Here's a quick summary of the what order of your commands will look like:
-```
-$ git status
-$ git add -A
-$ git commit -m "Your commit message"
-$ git push
-$ git push heroku master
-```

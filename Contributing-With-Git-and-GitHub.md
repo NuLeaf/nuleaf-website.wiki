@@ -2,5 +2,5 @@ The following steps intend to walk you through contributing to the GitHub reposi
 
 ### Sections
 - [Clone the repository to your computer to make changes](https://github.com/NuLeaf/nuleaf-website/wiki/Cloning-the-Repository-onto-your-Computer-Locally)
-- [Push your changes to GitHub and Heroku](https://github.com/NuLeaf/nuleaf-website/wiki/Pushing-your-Changes-to-GitHub-and-Heroku)
+- [Push your changes to GitHub](https://github.com/NuLeaf/nuleaf-website/wiki/Pushing-your-Changes-to-GitHub)
 - [Pull your teammates' changes and stay up to date](https://github.com/NuLeaf/nuleaf-website/wiki/Pull-Your-Team-Changes)

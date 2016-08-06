@@ -1,12 +1,6 @@
-## Accounts you need to sign up for
-- [GitHub](https://github.com/join)
-- [Heroku](https://signup.heroku.com/www-header) (You do not have to enter *Company Name*)
-
 The first thing you'll be doing is signing up for a few accounts. For starters, if you're reading this wiki without a GitHub account, shame on you!
 
-GitHub, put briefly, is the 3rd-party service we will be using to back-up our code. Outside of NuLEAF's uses for it, GitHub is in general a host for open source projects. Not only does it promote open source collaboration, but it also serves as a really nice beginner-friendly interface to Git, which you'll be learning about in a bit. Finally, because (mostly) everything is public and open source on GitHub, it also serves as a nice developer portfolio for employers to see what you have actually worked on. We at NuLEAF think this is a big plus for you guys as CS interns.
-
-Why we use Heroku will be elaborated upon in greater detail deeper in the wiki, but you can think of it as our test playground (aka test server) before we make changes to, for example, the actual website. If we break something, we'll know to fix it on Heroku so that the actual website won't be broken.
+GitHub, put briefly, is the 3rd-party service we will be using to back-up our code. Outside of NuLEAF's uses for it, GitHub is in general a host for open source projects. Not only does it promote open source collaboration, but it also serves as a really nice beginner-friendly interface to Git, which you'll be learning about in a bit. Finally, because (mostly) everything is public and open source on GitHub, it also serves as a nice developer portfolio for employers to see what you have actually worked on.
 
 ## Stuff you need to install
 - Git, which you can get [here](https://git-scm.com/downloads) or from GitHub (see optional next step)

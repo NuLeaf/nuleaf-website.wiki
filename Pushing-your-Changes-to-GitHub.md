@@ -47,23 +47,6 @@ $ git push
 ```
 You may be asked for your GitHub username and password so be sure to enter those in. Once you get your prompt back, check the repository you just pushed to (in this case, the [nuleaf-website repository](https://github.com/NuLeaf/nuleaf-website)) and click the "Commits" section on the top left. You should see a log with all the commits everyone has made, including yours if you were successful.
 
-## Pushing to Heroku
-If you want to see your changes on Heroku, follow the next few steps. Note that these steps **only** apply to the nuleaf-website repository. Also note that you should have already signed up for a Heroku account before continuing on.
-
-First, contact your team leader so that they can give you write access to the Heroku remote repository. This is similar to the step where you asked your team leader for write access to the GitHub remote repository.
-
-After they have added you, type in the following to add the Heroku remote:
-```
-$ git remote add heroku https://git.heroku.com/nuleaf.git
-```
-You only need to do this once after you've cloned the repository.
-
-Next, after you have already made your commits and changes, push to the Heroku remote repository:
-```
-$ git push heroku master
-```
-Once this process is finished and you get your prompt back, open up your browser and go to <http://nuleaf.herokuapp.com/> to view your changes on Heroku. That should be it!
-
 ## Quick Summary
 Here's a quick summary of the what order of your commands will look like:
 ```
